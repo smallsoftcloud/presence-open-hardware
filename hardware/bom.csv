@@ -1,0 +1,11 @@
+ID,qty,description_en,description_zh,candidate_material_or_function,status
+A1,1,Open rear carrier,开放背面骨架,PA12/PC prototype,geometry
+A2,1,Fixed lower bar,固定下横梁,engineering polymer,geometry
+A3,1,Sliding upper bar,滑动上横梁,engineering polymer,geometry
+A4,4,Adjustable jaws,可调夹爪,polymer with TPU/silicone contact pads,geometry only
+A5,1,Guard plate,屏幕护板,PC 2.5 mm,geometry
+A6,4,Captive window blanks,遮挡插片,PC; retention pending,geometry only
+A7,1,Power and control module,电源与控制模块,USB-C rechargeable; timer display and buttons,specification only
+A8,1,Timed latch and independent emergency release,定时锁扣及独立应急释放,fail-open; independent mechanical release,interface only
+A9,1 set,Upholstery and lining,皮料与衬里,0.8–1.2 mm leather or quality synthetic,appearance target
+A10,1 set,Hinge pin shims pads retainers,铰链轴垫片软垫防脱件,304 stainless pin and compliant pads,reference geometry; retention pending

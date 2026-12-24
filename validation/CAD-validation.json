@@ -1,0 +1,427 @@
+{
+  "nominal_rigid_envelope_mm": [
+    124.0,
+    208.0,
+    27.702
+  ],
+  "fit_configurations": [
+    {
+      "w": 64.0,
+      "h": 135.0,
+      "t": 6.5,
+      "max_closed_interference_mm3": 0.0,
+      "phone_interference_mm3": 0.0,
+      "opening_angles_deg_intersection_mm3": [
+        [
+          5,
+          0.0
+        ],
+        [
+          15,
+          0.0
+        ],
+        [
+          30,
+          0.0
+        ],
+        [
+          45,
+          0.0
+        ],
+        [
+          60,
+          0.0
+        ],
+        [
+          90,
+          0.0
+        ],
+        [
+          100,
+          0.0
+        ]
+      ],
+      "shim_mm": 8.5
+    },
+    {
+      "w": 64.0,
+      "h": 135.0,
+      "t": 14.0,
+      "max_closed_interference_mm3": 0.0,
+      "phone_interference_mm3": 0.0,
+      "opening_angles_deg_intersection_mm3": [
+        [
+          5,
+          0.0
+        ],
+        [
+          15,
+          0.0
+        ],
+        [
+          30,
+          0.0
+        ],
+        [
+          45,
+          0.0
+        ],
+        [
+          60,
+          0.0
+        ],
+        [
+          90,
+          0.0
+        ],
+        [
+          100,
+          0.0
+        ]
+      ],
+      "shim_mm": 1.0
+    },
+    {
+      "w": 64.0,
+      "h": 175.0,
+      "t": 6.5,
+      "max_closed_interference_mm3": 0.0,
+      "phone_interference_mm3": 0.0,
+      "opening_angles_deg_intersection_mm3": [
+        [
+          5,
+          0.0
+        ],
+        [
+          15,
+          0.0
+        ],
+        [
+          30,
+          0.0
+        ],
+        [
+          45,
+          0.0
+        ],
+        [
+          60,
+          0.0
+        ],
+        [
+          90,
+          0.0
+        ],
+        [
+          100,
+          0.0
+        ]
+      ],
+      "shim_mm": 8.5
+    },
+    {
+      "w": 64.0,
+      "h": 175.0,
+      "t": 14.0,
+      "max_closed_interference_mm3": 0.0,
+      "phone_interference_mm3": 0.0,
+      "opening_angles_deg_intersection_mm3": [
+        [
+          5,
+          0.0
+        ],
+        [
+          15,
+          0.0
+        ],
+        [
+          30,
+          0.0
+        ],
+        [
+          45,
+          0.0
+        ],
+        [
+          60,
+          0.0
+        ],
+        [
+          90,
+          0.0
+        ],
+        [
+          100,
+          0.0
+        ]
+      ],
+      "shim_mm": 1.0
+    },
+    {
+      "w": 86.0,
+      "h": 135.0,
+      "t": 6.5,
+      "max_closed_interference_mm3": 0.0,
+      "phone_interference_mm3": 0.0,
+      "opening_angles_deg_intersection_mm3": [
+        [
+          5,
+          0.0
+        ],
+        [
+          15,
+          0.0
+        ],
+        [
+          30,
+          0.0
+        ],
+        [
+          45,
+          0.0
+        ],
+        [
+          60,
+          0.0
+        ],
+        [
+          90,
+          0.0
+        ],
+        [
+          100,
+          0.0
+        ]
+      ],
+      "shim_mm": 8.5
+    },
+    {
+      "w": 86.0,
+      "h": 135.0,
+      "t": 14.0,
+      "max_closed_interference_mm3": 0.0,
+      "phone_interference_mm3": 0.0,
+      "opening_angles_deg_intersection_mm3": [
+        [
+          5,
+          0.0
+        ],
+        [
+          15,
+          0.0
+        ],
+        [
+          30,
+          0.0
+        ],
+        [
+          45,
+          0.0
+        ],
+        [
+          60,
+          0.0
+        ],
+        [
+          90,
+          0.0
+        ],
+        [
+          100,
+          0.0
+        ]
+      ],
+      "shim_mm": 1.0
+    },
+    {
+      "w": 86.0,
+      "h": 175.0,
+      "t": 6.5,
+      "max_closed_interference_mm3": 0.0,
+      "phone_interference_mm3": 0.0,
+      "opening_angles_deg_intersection_mm3": [
+        [
+          5,
+          0.0
+        ],
+        [
+          15,
+          0.0
+        ],
+        [
+          30,
+          0.0
+        ],
+        [
+          45,
+          0.0
+        ],
+        [
+          60,
+          0.0
+        ],
+        [
+          90,
+          0.0
+        ],
+        [
+          100,
+          0.0
+        ]
+      ],
+      "shim_mm": 8.5
+    },
+    {
+      "w": 86.0,
+      "h": 175.0,
+      "t": 14.0,
+      "max_closed_interference_mm3": 0.0,
+      "phone_interference_mm3": 0.0,
+      "opening_angles_deg_intersection_mm3": [
+        [
+          5,
+          0.0
+        ],
+        [
+          15,
+          0.0
+        ],
+        [
+          30,
+          0.0
+        ],
+        [
+          45,
+          0.0
+        ],
+        [
+          60,
+          0.0
+        ],
+        [
+          90,
+          0.0
+        ],
+        [
+          100,
+          0.0
+        ]
+      ],
+      "shim_mm": 1.0
+    },
+    {
+      "w": 75,
+      "h": 155,
+      "t": 10,
+      "max_closed_interference_mm3": 0.0,
+      "phone_interference_mm3": 0.0,
+      "opening_angles_deg_intersection_mm3": [
+        [
+          5,
+          0.0
+        ],
+        [
+          15,
+          0.0
+        ],
+        [
+          30,
+          0.0
+        ],
+        [
+          45,
+          0.0
+        ],
+        [
+          60,
+          0.0
+        ],
+        [
+          90,
+          0.0
+        ],
+        [
+          100,
+          0.0
+        ]
+      ],
+      "shim_mm": 5.0
+    },
+    {
+      "w": 70.6,
+      "h": 146.6,
+      "t": 8.25,
+      "max_closed_interference_mm3": 0.0,
+      "phone_interference_mm3": 0.0,
+      "opening_angles_deg_intersection_mm3": [
+        [
+          5,
+          0.0
+        ],
+        [
+          15,
+          0.0
+        ],
+        [
+          30,
+          0.0
+        ],
+        [
+          45,
+          0.0
+        ],
+        [
+          60,
+          0.0
+        ],
+        [
+          90,
+          0.0
+        ],
+        [
+          100,
+          0.0
+        ]
+      ],
+      "shim_mm": 6.75
+    },
+    {
+      "w": 77.6,
+      "h": 162.8,
+      "t": 8.2,
+      "max_closed_interference_mm3": 0.0,
+      "phone_interference_mm3": 0.0,
+      "opening_angles_deg_intersection_mm3": [
+        [
+          5,
+          0.0
+        ],
+        [
+          15,
+          0.0
+        ],
+        [
+          30,
+          0.0
+        ],
+        [
+          45,
+          0.0
+        ],
+        [
+          60,
+          0.0
+        ],
+        [
+          90,
+          0.0
+        ],
+        [
+          100,
+          0.0
+        ]
+      ],
+      "shim_mm": 6.800000000000001
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+W_mm,H_mm,T_mm,rear_shim_height_mm,result
+64.0,135.0,6.5,8.5,geometric PASS; no live fit validation
+64.0,135.0,14.0,1.0,geometric PASS; no live fit validation
+64.0,175.0,6.5,8.5,geometric PASS; no live fit validation
+64.0,175.0,14.0,1.0,geometric PASS; no live fit validation
+86.0,135.0,6.5,8.5,geometric PASS; no live fit validation
+86.0,135.0,14.0,1.0,geometric PASS; no live fit validation
+86.0,175.0,6.5,8.5,geometric PASS; no live fit validation
+86.0,175.0,14.0,1.0,geometric PASS; no live fit validation
+75,155,10,5.0,geometric PASS; no live fit validation
+70.6,146.6,8.25,6.75,geometric PASS; no live fit validation
+77.6,162.8,8.2,6.800000000000001,geometric PASS; no live fit validation
